@@ -1,0 +1,2 @@
+# Volt-coin-
+Mining bot 
